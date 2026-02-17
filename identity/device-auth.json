@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "deviceId": "0ce486759a61e0273b7736989c557f93a89784dede391c09c71a5f9cf48fdd23",
+  "tokens": {
+    "operator": {
+      "token": "fca858e6e7454672911021fb9004fa62",
+      "role": "operator",
+      "scopes": [
+        "operator.admin",
+        "operator.approvals",
+        "operator.pairing"
+      ],
+      "updatedAtMs": 1771234862156
+    }
+  }
+}

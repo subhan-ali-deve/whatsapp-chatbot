@@ -1,0 +1,56 @@
+############################
+# Dependencies
+############################
+node_modules/
+venv/
+__pycache__/
+
+############################
+# OpenClaw
+############################
+.openclaw/
+openclaw.db
+logs/
+*.log
+
+############################
+# Supabase
+############################
+.supabase/
+supabase/.temp/
+supabase/.branches/
+
+############################
+# Environment Variables
+############################
+.env
+.env.local
+.env.*
+!.env.example
+
+############################
+# Build Output
+############################
+dist/
+build/
+.next/
+out/
+
+############################
+# OS Files
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# IDE / Editor
+############################
+.vscode/
+.idea/
+
+############################
+# Lock Files (optional)
+############################
+# package-lock.json
+# pnpm-lock.yaml
+# yarn.lock

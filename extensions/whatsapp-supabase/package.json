@@ -1,0 +1,14 @@
+{
+  "name": "whatsapp-supabase",
+  "version": "1.0.0",
+  "description": "Sync OpenClaw WhatsApp bot to Supabase",
+  "openclaw": {
+    "extensions": {
+      "slot": "memory",
+      "entry": "./index.js"
+    }
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "whatsapp-supabase",
+  "name": "WhatsApp Supabase",
+  "version": "1.0.0",
+  "main": "index.js",
+  "description": "WhatsApp integration with Supabase",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "supabaseUrl": { "type": "string" },
+      "supabaseKey": { "type": "string" }
+    },
+    "required": ["supabaseUrl", "supabaseKey"]
+  },
+  "openclaw": {
+    "apiVersion": "^2026.1",
+    "type": "extension"
+  }
+}
